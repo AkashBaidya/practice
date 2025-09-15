@@ -1,0 +1,18 @@
+# requirements.txt (updated)
+# Web Framework (choose one)
+fastapi>=0.104.0
+uvicorn>=0.24.0
+# OR
+# flask>=2.3.0
+
+# Data Processing
+pandas>=2.0.0
+python-multipart>=0.0.6
+
+# Visualization
+matplotlib>=3.8.0
+
+# Testing (optional)
+pytest>=7.4.0
+requests>=2.31.0
+httpx>=0.24.0  # Required for FastAPI TestClient
